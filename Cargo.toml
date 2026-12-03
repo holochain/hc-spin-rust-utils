@@ -8,10 +8,10 @@ crate-type = ["cdylib"]
 
 [dependencies]
 # We keep those holochain dependencies separate from the root project to avoid irrelevant incompatibilities
-holochain_types = "0.7.1"
-holochain_zome_types = "0.7.1"
-holo_hash = "0.7.1"
-lair_keystore_api = "0.7.1"
+holochain_types = "0.7.2"
+holochain_zome_types = "0.7.2"
+holo_hash = "0.7.2"
+lair_keystore_api = "0.9.0"
 
 # Default enable napi9 feature, see https://nodejs.org/api/n-api.html#node-api-version-matrix
 napi = { version = "3.9.4", default-features = false, features = [
