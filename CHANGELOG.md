@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## \[[0.700.3-rc.0](https://github.com/holochain/hc-spin-rust-utils/compare/v0.700.2...v0.700.3-rc.0)\] - 2026-12-18
+
+### Features
+
+- Upgrade to holochain v0.7.3-rc.0
+
 ## \[[0.700.2](https://github.com/holochain/hc-spin-rust-utils/compare/v0.700.1...v0.700.2)\] - 2026-12-03
 
 ### Features
