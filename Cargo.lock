@@ -1186,9 +1186,9 @@ dependencies = [
 
 [[package]]
 name = "holochain_types"
-version = "0.7.2"
+version = "0.7.3-rc.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cb4e457aeb0f79636d66b0311fa5867ee265c6d10e5f5ae1c18be3f8ea54ac01"
+checksum = "5a943e6c2884078b64f921c1fcc6c17fcbdfbf9e5453f94bb3580409f6dd4988"
 dependencies = [
  "anyhow",
  "backtrace",
